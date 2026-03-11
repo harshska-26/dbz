@@ -1,0 +1,214 @@
+body {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  font-family:Arial, Helvetica, sans-serif;
+  background-color:RGB(39, 43, 51);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+#gohan-img{
+  height: 300px;
+  width: 70%;
+  transition: transform 0.4s ease;
+  overflow: visible;
+  transform-origin: top center;
+  cursor: pointer;
+}
+
+#bulma-img{
+  height: 300px;
+  width: 30%;
+  transition: transform 0.4s ease;
+  overflow: visible;
+  transform-origin: top center;
+  cursor: pointer;
+}
+
+#dodoria-img{
+  height: 300px;
+  width: 70%;
+  transition: transform 0.4s ease;
+  overflow: visible;
+  transform-origin: top center;
+  cursor: pointer;
+}
+
+.imgs {
+  height: 300px;
+  width: 50%;
+  transition: transform 0.4s ease;
+  overflow: visible;
+  transform-origin: top center;
+  cursor: pointer;
+}
+.img-cont{
+    border: 1px solid black;
+    height: 100%;
+    width: 20%;
+    text-align: center;
+    color: RGB(255, 255, 255);
+    background-color:white;
+    border-radius: 10px;
+    margin-top: 50px;
+    flex-wrap: wrap;
+}
+
+.imgs:hover{
+    transform: scale(1.15);
+    filter: drop-shadow(0px 10px 20px rgba(255, 255, 0, 0.4));
+}
+
+#image-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-evenly;
+  background-color:RGB(39, 43, 51);
+  gap: 50px;
+  margin-top: 20px;
+  padding: 50px;
+  flex-wrap: wrap;
+}
+
+#planet-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-evenly;
+  background-color:RGB(39, 43, 51);
+  gap: 50px;
+  margin-top: 20px;
+  padding: 50px;
+  flex-wrap: wrap;
+}
+
+#navbar {
+  display: flex;
+  background-color: whitesmoke;
+  justify-content: space-between;
+  width: 100%;
+  align-items: center;
+  padding: 0px 0px 0px 10px;
+}
+
+#homeimg {
+  height: 60px;
+  width: 70px;
+}
+
+#rightside {
+  display: flex;
+  gap: 20px;
+  justify-content: space-around;
+  margin-right: 20px;
+}
+
+#supportbutton {
+  color: white;
+  font-weight: bold;
+  border: 1px solid RGB(251, 192, 45);
+  background-color: RGB(251, 192, 45);
+  border-radius: 10px;
+}
+
+a {
+  padding: 10px;
+  color: RGB(97, 97, 97);
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: large;
+}
+
+a:hover{
+  cursor: pointer;
+  font-size: x-large;
+  color: black;
+}
+
+.Char-det{
+  line-height: 0.8;
+  background-color: RGB(60, 62, 68);
+  width: 99%;
+  border: 1px solid black;
+  margin: 0;
+  padding: 1px;
+  border-radius: 10px;
+  /* transform: translate(-1px); */
+}
+
+#bgimg{
+  height: 30%;
+  width: 50%;
+  align-items: center;
+}
+
+h3{
+  color: white;
+  font-size: xx-large;
+  line-height: 0.5;
+}
+
+strong{
+  color: white;
+}
+
+p{
+  color: RGB(246, 189, 46);
+  font-weight: 700;
+  font-size: large;
+  line-height: 1;
+  padding: 5px;
+}
+
+.planetimgs{
+  height: 200px;
+  width: 80%;
+  transition: transform 0.4s ease;
+  overflow: visible;
+  transform-origin: top center;
+  cursor: pointer;
+}
+
+.planetimgs:hover{
+  transform: scale(1.15);
+}
+
+.pl-cont{
+    border: 1px solid black;
+    height: 400px;
+    width: 20%;
+    text-align: center;
+    color: RGB(255, 255, 255);
+    background-color:white;
+    border-radius: 10px;
+    margin-top: 50px;
+}
+
+#PlanetsHeading{
+  font-size: xx-large;
+  color: black;
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+  width: 100%;
+  background-image: linear-gradient(to right, white , orange );
+}
+
+
+.Pl-det{
+  line-height: 0.8;
+  background-color: RGB(60, 62, 68);
+  height: 50%;
+  width: 99%;
+  border: 1px solid black;
+  margin: 0;
+  padding: 1px;
+  border-radius: 10px;
+}
+
+.Pl-det p {
+  padding: 10px;
+}
